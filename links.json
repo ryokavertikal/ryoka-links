@@ -1,0 +1,97 @@
+{
+  "site": {
+    "title": "Ryoka Links",
+    "heading": "Semua link penting. Rapi di satu tempat.",
+    "subtitle": "Kumpulan link favorit yang dikelompokkan per kategori, dengan yang terbaru selalu di atas.",
+    "about": [
+      "Halaman ini adalah tempat saya menyimpan link yang sering dipakai, dikelompokkan per kategori supaya mudah dicari kembali.",
+      "Daftarnya terus diperbarui. Link yang paling baru ditambahkan selalu tampil paling atas di beranda."
+    ],
+    "contact": [
+      {
+        "label": "Email",
+        "url": "mailto:halo@contoh.com"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/username"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "name": "Belajar Bahasa Jepang",
+      "links": [
+        {
+          "title": "WaniKani",
+          "url": "https://www.wanikani.com",
+          "description": "Belajar kanji dan kosakata dengan sistem pengulangan berjarak.",
+          "added": "2026-10-20"
+        },
+        {
+          "title": "NHK Easy Japanese",
+          "url": "https://www3.nhk.or.jp/nhkworld/lesson/id/",
+          "description": "Pelajaran bahasa Jepang dasar dari NHK, tersedia dalam bahasa Indonesia.",
+          "added": "2026-11-02"
+        },
+        {
+          "title": "Jisho",
+          "url": "https://jisho.org",
+          "description": "Kamus Jepang–Inggris. Bisa cari lewat kanji, hiragana, atau romaji.",
+          "added": "2026-11-15"
+        }
+      ]
+    },
+    {
+      "name": "Kuliah di Luar Negeri",
+      "links": [
+        {
+          "title": "UDI Norway",
+          "url": "https://www.udi.no/en/",
+          "description": "Direktorat Imigrasi Norwegia: visa, izin tinggal, dan persyaratan.",
+          "added": "2026-11-28"
+        },
+        {
+          "title": "Study in Norway",
+          "url": "https://www.studyinnorway.no",
+          "description": "Info resmi tentang kuliah, program studi, dan hidup di Norwegia.",
+          "added": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "name": "Web Development",
+      "links": [
+        {
+          "title": "MDN Web Docs",
+          "url": "https://developer.mozilla.org",
+          "description": "Dokumentasi lengkap HTML, CSS, dan JavaScript.",
+          "added": "2026-12-10"
+        },
+        {
+          "title": "GitHub",
+          "url": "https://github.com",
+          "description": "Tempat menyimpan dan mengelola kode proyek.",
+          "added": "2026-12-14"
+        },
+        {
+          "title": "Vercel",
+          "url": "https://vercel.com",
+          "description": "Platform untuk mempublikasikan website langsung dari GitHub.",
+          "added": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "name": "AI",
+      "links": [
+        {
+          "title": "Claude",
+          "url": "https://claude.ai",
+          "description": "Asisten AI untuk menulis, belajar, dan coding.",
+          "added": "2026-12-16"
+        }
+      ]
+    }
+  ]
+}
