@@ -43,18 +43,47 @@
       ]
     },
     {
-      "name": "Kuliah di Luar Negeri",
+      "name": "Tools",
       "links": [
         {
-          "title": "UDI Norway",
-          "url": "https://www.udi.no/en/",
-          "description": "Direktorat Imigrasi Norwegia: visa, izin tinggal, dan persyaratan.",
+          "title": "Tendedero",
+          "url": "https://tendedero.app/",
+          "description": "A tiny Mac app that hangs every screenshot, and anything you copy, on a line just above your screen. Rest the pointer in the menu bar and it glides down.",
           "added": "2026-11-28"
         },
         {
-          "title": "Study in Norway",
-          "url": "https://www.studyinnorway.no",
-          "description": "Info resmi tentang kuliah, program studi, dan hidup di Norwegia.",
+          "title": "10015",
+          "url": "https://10015.io/",
+          "description": "A free all-in-one toolbox: 660+ online tools for text, images, PDFs, social media and code. No bookmarks needed.",
+          "added": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "name": "Entertainment",
+      "links": [
+        {
+          "title": "Famelack",
+          "url": "https://famelack.com/",
+          "description": "Famelack is a simple way to watch live TV, listen to online radio, and explore live webcams from around the world directly in your browser..",
+          "added": "2026-11-28"
+        },
+        {
+          "title": "Norrm",
+          "url": "https://norrm.com/",
+          "description": "Online 24/7 radio",
+          "added": "2026-12-05"
+        },
+        {
+          "title": "laurie.fm",
+          "url": "https://www.laurie.fm/",
+          "description": "Play the chords in your head from your laptop keyboard.",
+          "added": "2026-12-05"
+        },
+        {
+          "title": "Meibooth",
+          "url": "https://www.meibooth.com/",
+          "description": "Create, capture, and share your moments with MEI.",
           "added": "2026-12-05"
         }
       ]
