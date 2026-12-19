@@ -89,24 +89,42 @@
       ]
     },
     {
-      "name": "Web Development",
+      "name": "Github",
       "links": [
         {
-          "title": "MDN Web Docs",
-          "url": "https://developer.mozilla.org",
-          "description": "Dokumentasi lengkap HTML, CSS, dan JavaScript.",
-          "added": "2026-12-10"
+          "title": "uncensored AI",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+"description": "Your own uncensored AI on your computer or your phone. Free, offline and private: no account, no limits, no refusals.",
+          "added": "2026-12-19"
         },
         {
-          "title": "GitHub",
-          "url": "https://github.com",
-          "description": "Tempat menyimpan dan mengelola kode proyek.",
+          "title": "popost",
+          "url": "https://github.com/PopostAI/popost",
+          "description": "Remake viral videos and image posts with AI agents",
           "added": "2026-12-14"
         },
         {
-          "title": "Vercel",
-          "url": "https://vercel.com",
-          "description": "Platform untuk mempublikasikan website langsung dari GitHub.",
+          "title": "motlab",
+          "url": "https://github.com/staryone/motlab",
+          "description": "A video engine where every scene is code, and an agent skill that writes the scenes for you.",
+          "added": "2026-12-14"
+        },
+        {
+          "title": "explainer-video",
+          "url": "https://github.com/doorlessai/explainer-video",
+          "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels.",
+          "added": "2026-12-14"
+        },
+        {
+          "title": "Claude animation skill",
+          "url": "https://github.com/artemnovitckii/claude-animation-skills",
+          "description": "Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. ",
+          "added": "2026-12-14"
+        },
+        {
+          "title": "Dokumenter Vertikal 3D",
+          "url": "https://github.com/yudhaharsanto/dokumenter-vertikal-3d",
+          "description": "Skill Claude Code untuk membuat motion graphic dokumenter vertikal 9:16 di Three.js — satu file HTML yang bisa diputar dan diekspor ke MP4 bersuara (1080p / 2K / 4K, 30 / 60 / 120 fps) langsung dari browser.",
           "added": "2026-12-14"
         }
       ]
@@ -115,12 +133,80 @@
       "name": "AI",
       "links": [
         {
-          "title": "Claude",
-          "url": "https://claude.ai",
-          "description": "Asisten AI untuk menulis, belajar, dan coding.",
-          "added": "2026-12-16"
-        }
+          "title": "iniprompt",
+          "url": "https://iniprompt.web.id/",
+          "description": "Explore curated prompts for design, content, branding, marketing, coding, and AI workflows.",
+          "added": "2026-12-18"
+        },
+      {
+       "title" : "treq",
+       "url" : "https://treg.to/",
+       "description" : "one API key to supercharge your agent ",
+       "added": "2026-12-19"
+      },
+      {
+       "title" : "Free AI Image Generator",
+       "url": "https://imagefree.net/",
+       "description ": "Create AI images for free, instantly, with no sign-up required.",
+        "added": "2026-12-19"
+      },
+      {
+       "title" : "openvibes",
+       "url": "https://openvibes.si/uncensored-ai",
+       "description ": "Every free uncensored AI model you can run yourself",
+        "added": "2026-12-19"
+      },
+      {
+       "title" : "Learn AI Layer by Layer",
+       "url" : "https://learnai.robennals.org/",
+       "description" : "A hands-on guide to how modern AI actually works, built up from scratch one idea at a time.",
+       "added": "2026-12-19"
+      },
+      {
+       "title" : "migoo",
+       "url" : "https://migoo.ai/",
+       "description" : "Create AI images for your marketing and e-commerce.",
+       "added": "2026-12-19"
+      },
+      {
+       "title" : "upsampler",
+       "url" : "https://upsampler.com/",
+       "description" : "Generate short videos from text prompts or animate images with AI online for free..",
+       "added": "2026-12-19"
+      },
       ]
-    }
+    },
+
+    {
+      "name": "Online Learnings",
+      "links": [
+        {
+          "title": "engki",
+          "url": "https://engki.app/",
+          "description": "belajar bahasa Inggris dari video..",
+          "added": "2026-12-16"
+        },
+        {
+          "title": "sswstudio",
+          "url": "https://latihan-ssw.pages.dev/",
+          "description": "Latihan terstruktur menuju 合格 (Lulus) SSW Jepang..",
+          "added": "2026-12-05"
+        },
+        {
+          "title": "utamago",
+          "url": "https://utamago.vercel.app/",
+          "description": "Belajar bahasa Jepang..",
+          "added": "2026-12-05"
+        },
+        {
+          "title": "fluenthub",
+          "url": "https://fluent-hub.netlify.app/",
+          "description": "Kuasai Bahasa Inggris Bertahap dari Dasar hingga Mahir.",
+          "added": "2026-12-05"
+        }
+
+      ]
+    },
+
   ]
 }
