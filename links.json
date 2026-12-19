@@ -45,6 +45,30 @@
         }
       ]
     },
+
+    {
+      "name": "Online Learning",
+      "links": [
+        {
+          "title": "engki",
+          "url": "https://engki.app/",
+          "description": "belajar bahasa Inggris dari video..",
+          "added": "2026-12-16"
+        },
+        {
+          "title": "Trace",
+          "url": "https://tracedraw.org/",
+          "description": "TraceDraw is a free, open-source vector editor for illustration, page layout and print. Opens .cdr files from version 1 to 27, plus SVG, PDF and AI..",
+          "added": "2026-11-02"
+        },
+        {
+          "title": "Free images",
+          "url": "https://www.publicdomainpictures.net/en/",
+          "description": "Browse 806,000+ free public domain images, photos and illustrations. Find backgrounds, nature, people and more, plus AI tools for .",
+          "added": "2026-11-15"
+        }
+      ]
+    },
     
     {
       "name": "Tools",
