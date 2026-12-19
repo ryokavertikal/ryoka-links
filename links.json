@@ -21,7 +21,7 @@
 
 // kategori 
   
-  "categories": [ <!-- awal -->
+  "categories": [ // awal 
     {
       "name": "Seni dan Desain",
       "links": [
@@ -69,4 +69,4 @@
   
     ] // akhir 
 
-} <// akhir
+} // akhir
