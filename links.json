@@ -1,4 +1,4 @@
-{ <!-- awal -->
+{ // awal 
   "site": {
     "title": "Ryoka Links",
     "heading": "Ryoka Links",
@@ -19,7 +19,7 @@
     ]
   },
 
-<!-- kategori -->
+// kategori 
   
   "categories": [ <!-- awal -->
     {
@@ -96,6 +96,6 @@
     }
           
   
-    ] <!-- akhir -->
+    ] // akhir 
 
-} <!-- akhir -->
+} <// akhir
