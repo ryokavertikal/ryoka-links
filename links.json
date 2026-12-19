@@ -1,4 +1,4 @@
-{ // awal 
+{ 
   "site": {
     "title": "Ryoka Links",
     "heading": "Ryoka Links",
@@ -19,9 +19,9 @@
     ]
   },
 
-// kategori 
+
   
-  "categories": [ // awal 
+  "categories": [ 
     {
       "name": "Seni dan Desain",
       "links": [
@@ -67,6 +67,6 @@
     
           
   
-    ] // akhir 
+    ] 
 
-} // akhir
+} 
