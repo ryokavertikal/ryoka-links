@@ -1,4 +1,4 @@
-{
+{ #awal
   "site": {
     "title": "Ryoka Links",
     "heading": "Ryoka Links",
@@ -18,7 +18,10 @@
       }
     ]
   },
-  "categories": [
+
+#KATEGORI
+  
+  "categories": [ #awal
     {
       "name": "Seni dan Desain",
       "links": [
@@ -42,6 +45,7 @@
         }
       ]
     },
+    
     {
       "name": "Tools",
       "links": [
@@ -58,6 +62,41 @@
           "added": "2026-12-05"
         }
       ]
-    }
+    },
+
+     {
+      "name": "Online Learnings",
+      "links": [
+        {
+          "title": "engki",
+          "url": "https://engki.app/",
+          "description": "belajar bahasa Inggris dari video..",
+          "added": "2026-12-16"
+        },
+        {
+          "title": "sswstudio",
+          "url": "https://latihan-ssw.pages.dev/",
+          "description": "Latihan terstruktur menuju 合格 (Lulus) SSW Jepang..",
+          "added": "2026-12-05"
+        },
+        {
+          "title": "utamago",
+          "url": "https://utamago.vercel.app/",
+          "description": "Belajar bahasa Jepang..",
+          "added": "2026-12-05"
+        },
+        {
+          "title": "fluenthub",
+          "url": "https://fluent-hub.netlify.app/",
+          "description": "Kuasai Bahasa Inggris Bertahap dari Dasar hingga Mahir.",
+          "added": "2026-12-05"
+        }
+
       ]
-}
+    }
+  
+    ] #akhir
+
+
+  
+} #akhir
