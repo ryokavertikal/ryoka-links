@@ -47,13 +47,13 @@
     },
 
     {
-      "name": "Online Learning",
+      "name": "Github",
       "links": [
         {
-          "title": "engki",
-          "url": "https://engki.app/",
-          "description": "belajar bahasa Inggris dari video..",
-          "added": "2026-12-16"
+          "title": "uncensored AI",
+          "url": "https://github.com/51bodila/all-uncensored-ai",
+"description": "Your own uncensored AI on your computer or your phone. Free, offline and private: no account, no limits, no refusals.",
+          "added": "2026-12-19"
         },
         {
           "title": "Trace",
@@ -66,6 +66,36 @@
           "url": "https://www.publicdomainpictures.net/en/",
           "description": "Browse 806,000+ free public domain images, photos and illustrations. Find backgrounds, nature, people and more, plus AI tools for .",
           "added": "2026-11-15"
+        }
+      ]
+    },
+
+    {
+      "name": "Online Learning",
+      "links": [
+        {
+          "title": "engki",
+          "url": "https://engki.app/",
+          "description": "belajar bahasa Inggris dari video..",
+          "added": "2026-12-16"
+        },
+        {
+          "title": "fluenthub",
+          "url": "https://fluent-hub.netlify.app/",
+          "description": "Kuasai Bahasa Inggris Bertahap dari Dasar hingga Mahir.",
+          "added": "2026-12-05"
+        },
+        {
+          "title": "sswstudio",
+          "url": "https://latihan-ssw.pages.dev/",
+          "description": "Latihan terstruktur menuju 合格 (Lulus) SSW Jepang..",
+          "added": "2026-12-05"
+        },
+        {
+          "title": "utamago",
+          "url": "https://utamago.vercel.app/",
+          "description": "Belajar bahasa Jepang..",
+          "added": "2026-12-05"
         }
       ]
     },
