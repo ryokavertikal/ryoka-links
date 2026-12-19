@@ -38,6 +38,12 @@
           "added": "2026-11-02"
         },
         {
+          "title": "sshow",
+          "url": "https://s.show/",
+          "description": "Make designs that move and respond. Show them anywhere, as they are..",
+          "added": "2026-11-12"
+        },
+        {
           "title": "Free public domain images",
           "url": "https://www.publicdomainpictures.net/en/",
           "description": "Browse 806,000+ free public domain images, photos and illustrations. Find backgrounds, nature, people and more, plus AI tools for .",
@@ -55,22 +61,52 @@
           "description": "Explore curated prompts for design, content, branding, marketing, coding, and AI workflows.",
           "added": "2026-12-18"
         },
+        {
+          "title": "motionsites",
+          "url": "https://motionsites.ai/",
+          "description": "Find and copy the best award-level website templates, dashboards and backgrounds.",
+          "added": "2026-12-18"
+        },
+        {
+          "title": "free mode ai",
+          "url": "https://www.freemode.ai/",
+          "description": "Create images, characters, stories, roleplay experiences, and worlds that other AI platforms restrict. Experience ultimate freedom.",
+          "added": "2026-12-19"
+        },
       {
        "title" : "treq",
        "url" : "https://treg.to/",
        "description" : "one API key to supercharge your agent ",
        "added": "2026-12-19"
       },
+        {
+       "title" : "Realistic AI Girl",
+       "url" : "https://realfakegirls.com/",
+       "description" : "Real Fake Girls is a public AI image gallery rated adult, built for quick discovery. ",
+       "added": "2026-12-19"
+      },
       {
        "title" : "Free AI Image Generator",
        "url": "https://imagefree.net/",
-       "description ": "Create AI images for free, instantly, with no sign-up required.",
+       "description" : "Create AI images for free, instantly, with no sign-up required.",
         "added": "2026-12-19"
       },
       {
        "title" : "openvibes",
        "url": "https://openvibes.si/uncensored-ai",
-       "description ": "Every free uncensored AI model you can run yourself",
+       "description" : "Every free uncensored AI model you can run yourself",
+        "added": "2026-12-19"
+      },
+      {
+       "title" : "Gentri AI",
+       "url": "https://gentri.ai/ai-image-generator",
+       "description" : "free  AI image generator",
+        "added": "2026-12-19"
+      },  
+      {
+       "title" : "prettysites",
+       "url": "https://prettysites.io/",
+       "description" : "Curated website prompts with the assets, structure and motion needed to build a polished result",
         "added": "2026-12-19"
       },
       {
@@ -104,9 +140,21 @@
           "added": "2026-11-28"
         },
         {
+          "title": "Live World",
+          "url": "https://liveworld.info/",
+          "description": "live cameras around the world",
+          "added": "2026-12-05"
+        },
+        {
           "title": "Norrm",
           "url": "https://norrm.com/",
           "description": "Online 24/7 radio",
+          "added": "2026-12-05"
+        },
+        {
+          "title": "masasilam",
+          "url": "https://www.masasilam.com/",
+          "description": "Perpustakaan digital untuk karya domain publik dan yang terbengkalai dan yang terdegradasi: buku, zine, film, dan kliping.",
           "added": "2026-12-05"
         },
         {
@@ -200,6 +248,18 @@
           "added": "2026-12-05"
         },
         {
+          "title": "gakkou no shiken",
+          "url": "https://www.gakkounoshiken.site/",
+          "description": "Pass Japan's CBT Exam With Real Test-Day Confidence...",
+          "added": "2026-12-05"
+        },
+        {
+          "title": "sinau",
+          "url": "https://www.sinau.app/",
+          "description": "Jalur siap pakai untuk JLPT N5–N1, JFT-Basic, HSK 1–4, CEFR A1–A2, dan TOPIK I: huruf, kata, dan tata bahasa per unit, dijelaskan dalam bahasa Indonesia, dengan suara di setiap kata..",
+          "added": "2026-12-05"
+        },
+        {
           "title": "utamago",
           "url": "https://utamago.vercel.app/",
           "description": "Belajar bahasa Jepang..",
@@ -212,9 +272,45 @@
       "name": "Tools",
       "links": [
         {
+          "title": "idroid",
+          "url": "https://idroid.run/",
+          "description": "iDroid runs iOS on your Android phone as an ordinary app, and your Android stays as it is: tap it, and a real iOS boots to the Home Screen in under a minute.",
+          "added": "2026-12-18"
+        },
+        {
           "title": "Tendedero",
           "url": "https://tendedero.app/",
           "description": "A tiny Mac app that hangs every screenshot, and anything you copy, on a line just above your screen. Rest the pointer in the menu bar and it glides down.",
+          "added": "2026-11-28"
+        },
+         {
+          "title": "YT Outlier ",
+          "url": "https://ytoutlier.com/",
+          "description": "Every one of them is a format you can steal and rework for your niche. ",
+          "added": "2026-11-28"
+        },
+        {
+          "title": "Pivot ",
+          "url": "https://www.getpivot.one/",
+          "description": "Your messy windows.Let Pivot handle them.",
+          "added": "2026-11-28"
+        },
+        {
+          "title": "EveryCityMap",
+          "url": "https://everycitymap.com/",
+          "description": "Beautiful maps of every city.",
+          "added": "2026-11-28"
+        },
+         {
+          "title": "Postspark",
+          "url": "https://postspark.app/",
+          "description": "Your screenshots editor",
+          "added": "2026-11-28"
+        },
+        {
+          "title": "inihabits",
+          "url": "https://inithabits.com/",
+          "description": "a habit tracker that looks like a terminal.",
           "added": "2026-11-28"
         },
         {
