@@ -290,6 +290,18 @@
           "added": "2026-12-05"
         },
         {
+          "title": "Belajar AI",
+          "url": "https://www.belajar-ai.tech/",
+          "description": "Katalog skill AI, repo pilihan, dan tutorial praktis dari Skyzee.",
+          "added": "2026-12-22"
+        },
+        {
+          "title": "Terry Djony",
+          "url": "https://ai.terrydjony.com/id",
+          "description": "Alur kerja AI buat konten, SEO, dan audit situs. Ditulis dalam Bahasa Indonesia dan Inggris.",
+          "added": "2026-12-22"
+        },
+        {
           "title": "sinau",
           "url": "https://www.sinau.app/",
           "description": "Jalur siap pakai untuk JLPT N5–N1, JFT-Basic, HSK 1–4, CEFR A1–A2, dan TOPIK I: huruf, kata, dan tata bahasa per unit, dijelaskan dalam bahasa Indonesia, dengan suara di setiap kata..",
@@ -312,6 +324,18 @@
           "url": "https://idroid.run/",
           "description": "iDroid runs iOS on your Android phone as an ordinary app, and your Android stays as it is: tap it, and a real iOS boots to the Home Screen in under a minute.",
           "added": "2026-12-18"
+        },
+        {
+          "title": "Siar",
+          "url": "https://siar.awancerah.cloud/",
+          "description": "Software live streaming untuk Mac, Windows, dan Linux.",
+          "added": "2026-12-23"
+        },
+        {
+          "title": "Contelis",
+          "url": "https://contelis.com/",
+          "description": "AI animation tool: animated videos made with Claude, ChatGPT or any MCP app.",
+          "added": "2026-12-23"
         },
         {
           "title": "NoSignups",
@@ -361,11 +385,23 @@
           "description": "Your screenshots editor",
           "added": "2026-11-28"
         },
+         {
+          "title": "Postspark",
+          "url": "https://shots.so/",
+          "description": "Create Amazing Mockups",
+          "added": "2026-12-23"
+        },
         {
           "title": "inihabits",
           "url": "https://inithabits.com/",
           "description": "a habit tracker that looks like a terminal.",
           "added": "2026-11-28"
+        },
+        {
+          "title": "once",
+          "url": "https://once.kousozo.tech/",
+          "description": "One Calm Experience. Calm, simple TV for the whole home.",
+          "added": "2026-12-23"
         },
         {
           "title": "10015",
